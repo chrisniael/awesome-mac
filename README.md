@@ -66,3 +66,4 @@ Awesome software I used.
 - [VLC](https://www.videolan.org/vlc)
 - [SwitchResX](http://www.madrau.com)
 - [Keka](https://github.com/aonez/Keka)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
